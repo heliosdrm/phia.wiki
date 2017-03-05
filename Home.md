@@ -3,8 +3,22 @@ This page answers some of the most typical questions asked by users of the R-pac
 
 Some users have doubts that are not that much related to how the package works, but are rather general questions on statistics or model fitting. Those questions will not be answered in these FAQ, since there are many available resources on the web with excellent introductions to statistics, which readers are encouraged to look into.
 
-## Mathematics behind "phia" functions
+## [[Maths behind phia functions]]
 
+* What is the meaning of the column "Value" in the tables returned by `testInteractions`?
+* How does `testInteractions` test pairwise comparisons: by Scheffé's method, Tukey's...?
+* Why do I obtain p-values from a Chi-squared distribution instead of an F distribution?
+* Can I analyse with "phia" models fitted by other methods (GAM, RLM...)?
+
+## Customizing interaction tests
+
+* I would like to test differences between factor levels, but in different combinations to those given by `testInteractions`.
+* The p-values reported by `testInteractions` are all very close to 1, although according to the ANOVA there were significant differences and interactions.
+
+## GLMs and link functions
+
+* What does the column "SE of link" mean in the tables of `interactionMeans`?
+* How can I interpret the values of adjusted means and interactions of a GLM
 
 ## Factors and covariates
 

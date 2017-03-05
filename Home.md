@@ -7,7 +7,7 @@ Some users have doubts that are not that much related to how the package works, 
 
 * [[What is the meaning of the column "Value" in the tables returned by `testInteractions`?|Maths-behind-phia-functions#what-is-the-meaning-of-the-column-value-in-the-tables-returned-by-testinteractions]]
 * [[How does `testInteractions` test pairwise comparisons: by Scheffé's method, Tukey's...?|Maths-behind-phia-functions#how-does-testinteractions-test-pairwise-comparisons-by-scheffés-method-tukeys]]
-* [[Why do I obtain p-values from a Chi-squared distribution instead of an F distribution?|Maths-behind-phia-functions#why-do-i-obtain-p-values-from-a-chi-swuared-distribution-instead-of-an-f-distribution]]
+* [[Why do I obtain p-values from a Chi-squared distribution instead of an F distribution?|Maths-behind-phia-functions#why-do-i-obtain-p-values-from-a-chi-squared-distribution-instead-of-an-f-distribution]]
 * [[Can I analyse with "phia" models fitted by other methods (GAM, RLM...)|Maths-behind-phia-functions#can-i-analyse-with-phia-models-fitted-by-other-methods-gam-rlm]]?
 
 ## Customizing interaction tests
